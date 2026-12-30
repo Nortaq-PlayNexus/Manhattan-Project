@@ -54,9 +54,10 @@ A source's existence does not prove the claims made about it. Search-result coun
 
 1. Read [the research protocol](methods/RESEARCH_PROTOCOL.md).
 2. Review [the initial leads](research/INITIAL_LEADS.md).
-3. Add candidate records to [the source register](sources/source-register.csv).
-4. Preserve exact quotations with page or folio references.
-5. Record every substantive claim in a report with citations to the underlying records.
+3. See the [British intelligence and Manhattan Project records catalogue](research/BRITISH_INTELLIGENCE_CATALOGUE.md).
+4. Add candidate records to [the source register](sources/source-register.csv).
+5. Preserve exact quotations with page or folio references.
+6. Record every substantive claim in a report with citations to the underlying records.
 
 ## Scope note
 
